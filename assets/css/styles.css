@@ -456,9 +456,11 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 /* ========== Checkout ========== */
 .btn:disabled { opacity: 0.45; cursor: not-allowed; }
 
-.checkout { grid-template-columns: 1.4fr 1fr; width: min(960px, 100%); }
+.checkout { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); width: min(960px, 100%); overflow-x: hidden; }
 .checkout__formulario { display: flex; flex-direction: column; gap: 1.1rem; padding: 2rem; }
-.checkout__fila { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.checkout__fila { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; }
+.checkout__formulario,
+.checkout__resumen { min-width: 0; }
 .checkout__volver {
   align-self: flex-start;
   font-size: 0.64rem;
@@ -485,6 +487,14 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   font: inherit;
   font-size: 0.85rem;
   color: var(--texto);
+}
+.campo input:not([type="radio"]):not([type="checkbox"]),
+.campo select { width: 100%; min-width: 0; border-radius: 0; }
+.campo select {
+  appearance: none;
+  padding-right: 2rem;
+  text-overflow: ellipsis;
+  background: #f8f4ea url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%234a1520' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 0.8rem center;
 }
 .campo input:focus,
 .campo select:focus { outline: none; border-color: var(--bordo); }
@@ -633,8 +643,10 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   .tarjeta__pie { flex-direction: column; align-items: stretch; }
   .modal__contenido { grid-template-columns: 1fr; }
   .modal__imagen { max-height: 240px; }
-  .checkout { grid-template-columns: 1fr; }
-  .checkout__fila { grid-template-columns: 1fr; }
+  .checkout { grid-template-columns: minmax(0, 1fr); }
+  .checkout__fila { grid-template-columns: minmax(0, 1fr); }
+  .campo input:not([type="radio"]):not([type="checkbox"]),
+  .campo select { font-size: 1rem; }
   .checkout__formulario,
   .checkout__resumen { padding: 1.5rem 1.2rem; }
   .origen { grid-template-columns: 1fr; }
