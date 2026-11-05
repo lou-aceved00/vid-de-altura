@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vid de Altura — Vinos Catamarqueños en Buenos Aires.">
+  <meta name="author" content="Vid de Altura">
+  <meta name="keywords" content="vinos, bodega, Catamarca, Dunas, Tierra de Volcanes, Michango.">
+  <meta property="og:title" content="Vid de Altura | Vinos de Catamarca">
+  <meta property="og:description" content="Una selección de vinos nacidos entre montañas, suelos áridos y silencios inmensos">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <title>Vid de Altura | Vinos de Catamarca</title>
+</head>
+
+<body>
+<header class="header">
+  <a href="#inicio" class="logo">
+    <svg class="logo__icono" viewBox="0 0 48 32" aria-hidden="true">
+      <path d="M2 30 L16 10 L24 20 L32 6 L46 30 Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+    </svg>
+    <span class="logo__texto">
+      <span class="logo__nombre">VID DE ALTURA</span>
+      <span class="logo__bajada">VINOS DE CATAMARCA</span>
+    </span>
+  </a>
+
+  <nav class="nav">
+    <a href="#catalogo">Vinos</a>
+    <a href="#origen">Nuestro origen</a>
+    <a href="#bodegas">Bodegas</a>
+  </nav>
+
+  <div class="header__acciones">
+    <a href="#catalogo" class="enlace-subrayado">VER CATÁLOGO</a>
+    <button id="botonCarrito" class="carrito-icono" aria-label="Abrir carrito">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <path d="M3 4h2l2.4 11h10.2l2-8H6.2" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="9" cy="19" r="1.4" fill="currentColor"/>
+        <circle cx="17" cy="19" r="1.4" fill="currentColor"/>
+      </svg>
+      <span id="contadorCarrito" class="carrito-icono__contador">0</span>
+    </button>
+  </div>
+</header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <p class="hero__etiqueta">CATAMARCA · ARGENTINA</p>
+      <h1 class="hero__titulo">Donde la vid<br>toca el cielo.</h1>
+      <p class="hero__texto">Una selección de vinos nacidos entre montañas, suelos áridos y silencios inmensos.</p>
+      <a href="#catalogo" class="btn btn--outline">DESCUBRIR LOS VINOS</a>
+    </section>
+
+    <section id="catalogo" class="catalogo">
+  <div class="catalogo__encabezado">
+    <p class="etiqueta">LA SELECCIÓN</p>
+    <h2 class="titulo-seccion">Vinos de altura.</h2>
+  </div>
+
+  <div class="filtros">
+    <input type="search" id="buscador" class="filtros__buscador" placeholder="Buscar vino o bodega">
+    <label class="filtros__grupo">
+    <span>CEPA</span>
+    <select id="filtroCepa"><option value="todas">Todas</option></select>
+</label>
+    <label class="filtros__grupo">
+      <span>BODEGA</span>
+      <select id="filtroBodega"><option value="todas">Todas</option></select>
+    </label>
+    <span id="contadorResultados" class="filtros__resultados"></span>
+  </div>
+
+  <div id="contenedorVinos" class="grilla-vinos"></div>
+</section>
+
+    <section id="origen" class="origen">
+  <div class="origen__imagen" role="img" aria-label="Montañas de Catamarca"></div>
+  <div class="origen__texto">
+    <h2 class="origen__titulo">Lo extraordinario no siempre está lejos.</h2>
+    <p class="origen__bajada">Está en una etiqueta que todavía no conocías. En una provincia con otra escala. En el carácter de un vino que llega desde la altura.</p>
+    <ol class="origen__lista">
+      <li><span>01</span> Selección exclusivamente catamarqueña</li>
+      <li><span>02</span> Etiquetas menos habituales en Buenos Aires</li>
+      <li><span>03</span> Compra simple, clara y cuidadosamente presentada</li>
+    </ol>
+  </div>
+</section>
+
+<div class="pilares">
+  <p><small>ORIGEN</small>Vinos de Catamarca</p>
+  <p><small>DESTINO</small>Envíos a Buenos Aires</p>
+  <p><small>CURADURÍA</small>Etiquetas con identidad</p>
+</div>
+
+<section id="bodegas" class="bodegas">
+  <div class="bodegas__encabezado">
+    <div>
+      <p class="etiqueta">TERRITORIO Y PERSONAS</p>
+      <h2 class="titulo-seccion">Bodegas de Catamarca.</h2>
+    </div>
+    <p class="bodegas__bajada">Una selección abierta a distintas voces de la provincia. Cada bodega conserva su nombre, su mirada y su procedencia.</p>
+  </div>
+  <div id="contenedorBodegas" class="grilla-bodegas"></div>
+</section>
+  </main>
+
+  <div id="modalDetalle" class="modal" hidden></div>
+  <div id="modalCheckout" class="modal" hidden></div>
+  <div id="fondoCarrito" class="fondo-carrito" hidden></div>
+
+<aside id="panelCarrito" class="panel-carrito" aria-label="Carrito de compras" inert>
+  <header class="panel-carrito__encabezado">
+    <h2 class="panel-carrito__titulo">Tu carrito</h2>
+    <button class="modal__cerrar" data-accion="cerrar-carrito" aria-label="Cerrar carrito">&times;</button>
+  </header>
+  <div id="itemsCarrito" class="panel-carrito__items"></div>
+  <footer id="pieCarrito" class="panel-carrito__pie"></footer>
+</aside>
+
+<footer id="piePagina" class="footer">
+  <div class="footer__principal">
+    <div class="footer__marca">
+      <p class="footer__nombre">VID DE ALTURA</p>
+      <p class="footer__lema">Vinos de altura, nacidos en Catamarca y seleccionados para descubrir en Buenos Aires.</p>
+    </div>
+    <nav class="footer__columna" aria-label="Navegación del pie">
+      <h4>NAVEGAR</h4>
+      <a href="#catalogo">Vinos</a>
+      <a href="#origen">Nuestro origen</a>
+      <a href="#bodegas">Bodegas</a>
+    </nav>
+    <div class="footer__columna">
+      <h4>CONTACTO</h4>
+      <span>hola@videaltura.com.ar</span>
+      <span>Buenos Aires, Argentina</span>
+    </div>
+  </div>
+  <div class="footer__legal">
+    <span>© 2026 Vid de Altura</span>
+    <span>Beber con moderación. Prohibida su venta a menores de 18 años.</span>
+    <span class="footer__acciones">
+      <button class="enlace-subrayado" data-accion="restablecer">RESTABLECER DEMO</button>
+      <a href="#inicio" class="enlace-subrayado">VOLVER ARRIBA ↑</a>
+    </span>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

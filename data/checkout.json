@@ -1,0 +1,13 @@
+{
+  "envioGratisDesde": 80000,
+  "envios": [
+    { "id": "caba", "nombre": "Ciudad de Buenos Aires", "costo": 3500, "plazo": "2 a 3 días hábiles" },
+    { "id": "gba", "nombre": "Gran Buenos Aires", "costo": 5500, "plazo": "3 a 5 días hábiles" },
+    { "id": "interior", "nombre": "Resto de la provincia de Buenos Aires", "costo": 8500, "plazo": "5 a 7 días hábiles" }
+  ],
+  "mediosPago": [
+    { "id": "transferencia", "nombre": "Transferencia bancaria", "descuento": 10 },
+    { "id": "tarjeta", "nombre": "Tarjeta de crédito o débito", "descuento": 0 },
+    { "id": "mercadopago", "nombre": "Mercado Pago", "descuento": 0 }
+  ]
+}

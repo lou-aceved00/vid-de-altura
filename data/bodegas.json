@@ -1,0 +1,20 @@
+[
+  {
+    "id": "michango",
+    "nombre": "Michango",
+    "descripcion": "Un viñedo verdaderamente mágico situado en la localidad de Siján, dentro del Valle de Pomán, Catamarca. Las fincas de la bodega descansan bajo la presencia imponente de El Manchao, un majestuoso cerro que se eleva para conectar con el cielo a 4.561 metros sobre el nivel del mar. La influencia protectora de esta cumbre, combinada con la pureza del aire de montaña, crea un microclima excepcional que se traduce en vinos elegantes, expresivos y llenos de la energía vital de su entorno.",
+    "imagen": "bodega-michango.jpg"
+  },
+  {
+    "id": "tierra-de-volcanes",
+    "nombre": "Tierra de Volcanes",
+    "descripcion": "Ubicada en el confín noroeste de la provincia de Catamarca, al pie de la cordillera de los Andes, esta bodega nace entre la mayor concentración de los volcanes más altos del mundo. Las parcelas de Tierra de Volcanes son una fiel expresión de la esencia de su origen extremo. En este paisaje agreste, los vientos helados y las grandes amplitudes térmicas forjan una identidad inigualable, dando vida a vinos de altura con un carácter resiliente y profundo.",
+    "imagen": "tierra-de-volcanes.jpg"
+  },
+  {
+    "id": "dunas",
+    "nombre": "Dunas",
+    "descripcion": "Emplazada en el corazón del desierto de altura catamarqueño, rodeada por los imponentes mares de arena de Fiambalá, esta bodega captura la magia de un terroir extremo e inexplorado. Las vides hunden sus raíces en suelos arenosos de excelente drenaje, desafiando la aridez bajo un sol inclemente y noches de frío intenso. Este oasis vitivinícola produce ejemplares de gran concentración aromática y una mineralidad distintiva, reflejando el misterio y la fuerza del paisaje de Medanitos.",
+    "imagen": "dunas.jpg"
+  }
+]
