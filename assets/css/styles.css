@@ -188,9 +188,8 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   border-radius: 999px;
   background: #f8f4ea;
   overflow: hidden;
-  transition: box-shadow 0.2s;
 }
-.filtros__buscador:focus-within { box-shadow: 0 0 0 3px rgba(235, 211, 195, 0.15); }
+.filtros__buscador:focus-within { border-color: var(--bordo); }
 
 .filtros__buscador input {
   flex: 1;
@@ -212,11 +211,10 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .filtros__lupa {
   display: grid;
   place-items: center;
-  width: 54px;
-  background: var(--bordo);
-  color: var(--crema);
+  width: 52px;
+  background: transparent;
+  color: var(--bordo);
 }
-
 /* Selectores de cepa y bodega, también en píldora */
 .filtros__grupo { display: flex; flex-direction: column; gap: 0.35rem; flex: 0 1 200px; min-width: 0; }
 .filtros__grupo span { padding-left: 1.2rem; font-size: 0.58rem; letter-spacing: 0.18em; color: var(--texto-suave); }
