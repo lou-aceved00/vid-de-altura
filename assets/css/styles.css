@@ -184,13 +184,13 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   flex: 1 1 260px;
   min-width: 0;
   height: 46px;
-  border: 1px solid var(--bordo);
+  border: 1px solid var(--linea);
   border-radius: 999px;
   background: #f8f4ea;
   overflow: hidden;
   transition: box-shadow 0.2s;
 }
-.filtros__buscador:focus-within { box-shadow: 0 0 0 3px rgba(74, 21, 32, 0.15); }
+.filtros__buscador:focus-within { box-shadow: 0 0 0 3px rgba(235, 211, 195, 0.15); }
 
 .filtros__buscador input {
   flex: 1;
