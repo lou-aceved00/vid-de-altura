@@ -3,7 +3,7 @@
 Simulador de e-commerce de una vinoteca boutique con vinos de Catamarca.
 Proyecto final del curso de JavaScript.
 
-**Demo online:** https://lou-aceved00.github.io/vid-de-altura/
+**Demo online:** https://TU-USUARIO.github.io/vid-de-altura/
 
 ## Qué se puede hacer
 

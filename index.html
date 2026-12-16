@@ -64,16 +64,25 @@
   </div>
 
   <div class="filtros">
-    <input type="search" id="buscador" class="filtros__buscador" placeholder="Buscar vino o bodega">
+    <label class="filtros__buscador">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M15.5 15.5L21 21" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+      <input type="search" id="buscador" placeholder="Buscar vino o bodega" aria-label="Buscar vino o bodega">
+    </label>
     <label class="filtros__grupo">
-    <span>CEPA</span>
-    <select id="filtroCepa"><option value="todas">Todas</option></select>
-</label>
+      <span>CEPA</span>
+      <select id="filtroCepa"><option value="todas">Todas</option></select>
+    </label>
     <label class="filtros__grupo">
       <span>BODEGA</span>
       <select id="filtroBodega"><option value="todas">Todas</option></select>
     </label>
-    <span id="contadorResultados" class="filtros__resultados"></span>
+    <div class="filtros__estado">
+      <span id="contadorResultados" class="filtros__resultados"></span>
+      <button type="button" id="botonLimpiarFiltros" class="enlace-subrayado" hidden>LIMPIAR FILTROS</button>
+    </div>
   </div>
 
   <div id="contenedorVinos" class="grilla-vinos"></div>
